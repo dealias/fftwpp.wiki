@@ -1,1 +1,1 @@
-[FFTW++ Home Page](http://fftwpp.sourceforge.net/)
+[Latest FFTW++ release](http://fftwpp.sourceforge.net/)
